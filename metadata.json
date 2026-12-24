@@ -1,0 +1,6 @@
+{
+  "name": "BPR Menu & Order",
+  "description": "Bilingual Urdu and English menu, recipe histories, ingredient details, and online ordering app for BPR (Burger | Pasta | Rice), Johar Town Lahore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

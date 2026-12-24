@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold circular ring badge -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF5A623"
+        android:strokeWidth="3.2"
+        android:pathData="M54,23 A31,31 0 1,1 53.99,23 Z" />
+    <!-- Burger Top Dome Bun -->
+    <path
+        android:fillColor="#FFF7F5F2"
+        android:pathData="M34,50 C34,37 42,32 54,32 C66,32 74,37 74,50 Z" />
+    <!-- Sesame seeds cutout accent -->
+    <path
+        android:fillColor="#FFF5A623"
+        android:pathData="M45,40 a2,1.2 0 1,0 4,0 a2,1.2 0 1,0 -4,0 M54,37 a2,1.2 0 1,0 4,0 a2,1.2 0 1,0 -4,0 M61,42 a2,1.2 0 1,0 4,0 a2,1.2 0 1,0 -4,0" />
+    <!-- Melted Cheese / Flame Ribbon -->
+    <path
+        android:fillColor="#FFF5A623"
+        android:pathData="M31,53 L77,53 L73,58 L65,55 L58,60 L50,55 L42,58 L34,55 Z" />
+    <!-- Juicy Patty -->
+    <path
+        android:fillColor="#FF1A1012"
+        android:pathData="M33,61 L75,61 C76.5,61 77.5,62.5 77.5,64 C77.5,65.5 76.5,67 75,67 L33,67 C31.5,67 30.5,65.5 30.5,64 C30.5,62.5 31.5,61 33,61 Z" />
+    <!-- Bottom Bun -->
+    <path
+        android:fillColor="#FFF7F5F2"
+        android:pathData="M34,70 L74,70 C74,74.5 70,77 65,77 L43,77 C38,77 34,74.5 34,70 Z" />
+</vector>
